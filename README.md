@@ -8,7 +8,7 @@ Live at: https://mostafizurr001.github.io
 
 - React 19 + Vite
 - [Motion](https://motion.dev) for scroll reveals, layout transitions, and the animated nav / filters / tabs
-- Fonts bundled locally via Fontsource (Instrument Serif, Inter, JetBrains Mono) — no runtime CDN calls
+- Inter (bundled locally via Fontsource) — no runtime CDN calls
 - Animations respect the visitor's `prefers-reduced-motion` setting
 
 ## Structure
