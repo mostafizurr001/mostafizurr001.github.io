@@ -27,14 +27,7 @@ npm run build     # production build into dist/
 npm run preview   # serve the production build
 ```
 
-## Deploying
 
-GitHub Pages must use **Settings → Pages → Build and deployment → Source: GitHub Actions**
-(not "Deploy from a branch"). After that, pushing to `main` redeploys automatically.
-
-The site intentionally omits phone number and street address; contact is via email, GitHub, and Google Scholar.
-
-## Links
 
 - GitHub: https://github.com/mostafizurr001
 - Google Scholar: https://scholar.google.com/citations?user=XIoOgxQAAAAJ&hl=en
