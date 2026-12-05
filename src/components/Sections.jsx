@@ -39,9 +39,9 @@ export function Education() {
 }
 
 /* ---------- Publications ---------- */
-function Publication({ p, defaultOpen }) {
+function Publication({ p, index, defaultOpen }) {
   const [open, setOpen] = useState(defaultOpen);
-  const panelId = `pub-${p.year}`;
+  const panelId = `pub-${index}`;
   return (
     <motion.li variants={item} className={`pub ${open ? 'is-open' : ''}`}>
       <button className="pub-head" aria-expanded={open} aria-controls={panelId} onClick={() => setOpen((v) => !v)}>
@@ -65,8 +65,13 @@ function Publication({ p, defaultOpen }) {
             transition={{ duration: 0.45, ease: EASE }}
           >
             <div className="pub-panel-inner">
-              <p className="muted">{p.body}</p>
+              {p.body && <p className="muted">{p.body}</p>}
               <Tags tags={p.tags} />
+              {p.href && (
+                <div className="pub-link">
+                  <ExternalLink href={p.href}>{p.linkLabel || 'View paper'}</ExternalLink>
+                </div>
+              )}
             </div>
           </motion.div>
         )}
@@ -83,7 +88,7 @@ export function Publications() {
       </Reveal>
       <StaggerList as="ul" className="pubs">
         {publications.map((p, i) => (
-          <Publication key={p.title} p={p} defaultOpen={i === 0} />
+          <Publication key={p.title} p={p} index={i} defaultOpen={i === 0} />
         ))}
       </StaggerList>
     </Section>
