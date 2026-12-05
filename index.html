@@ -38,6 +38,9 @@ h2{font-size:1.6rem;color:var(--accent);margin-bottom:1.2rem;border-bottom:2px s
 .tagrow{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.5rem}
 .tag{background:#0b1324;border:1px solid var(--border);color:var(--accent2);font-size:.8rem;padding:.18rem .6rem;border-radius:999px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.sub{font-size:1.1rem;color:var(--text);margin:2rem 0 .3rem}
+.subnote{color:var(--muted);font-size:.92rem;margin-bottom:1rem}
+.status{color:var(--muted);font-size:.85rem;margin-top:.55rem;font-style:italic}
 @media(max-width:700px){.grid2{grid-template-columns:1fr}.hero h1{font-size:1.7rem}nav{position:static}}
 a{color:var(--accent)}
 footer{text-align:center;color:var(--muted);font-size:.85rem;padding:2.5rem 1.25rem;border-top:1px solid var(--border);margin-top:2rem}
@@ -137,6 +140,53 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:2.5rem 1.25
       <h3>AI Coding-Agent Dependency Audit</h3>
       <p>Independent research project: a reproducible pilot and proposed preregistered study measuring whether AI agents' declared step dependencies agree with blinded annotations and have behavioral consequences under interventions. <a href="https://github.com/mostafizurr001/ai-coding-agent-dependency-audit" target="_blank" rel="noopener">Repository</a></p>
       <div class="tagrow"><span class="tag">AI safety</span><span class="tag">Evaluation</span><span class="tag">Open research</span></div>
+    </div>
+  </div>
+
+  <h3 class="sub">Research code and tools — open, some still in progress</h3>
+  <p class="subnote">Each repository states what is validated and what is not. None of these claims a real-data result that the repository does not contain.</p>
+  <div class="grid2">
+    <div class="card">
+      <h3>Observability Ceiling for LLM-Agent Failure Monitors</h3>
+      <p>Pre-registered measurement stack testing whether requiring agents to emit per-step commitment and dependency records raises how much failure evidence a trajectory prefix contains. The pipeline refuses to report anything its input data cannot support. <a href="https://github.com/mostafizurr001/obsceiling" target="_blank" rel="noopener">Repository</a></p>
+      <div class="tagrow"><span class="tag">LLM agents</span><span class="tag">Pre-registration</span><span class="tag">Evaluation</span></div>
+      <div class="status">Status: code validated on simulated data with planted ground truth; on public data the pipeline returns INCONCLUSIVE. No real-data result yet.</div>
+    </div>
+    <div class="card">
+      <h3>Stealth-Residue Forensics</h3>
+      <p>Pre-registered study of whether the forensic signature left by watermark removal stays detectable against an attacker that is optimised to avoid leaving one, with distortion-matched controls and leave-one-remover-out evaluation. <a href="https://github.com/mostafizurr001/stealth-residue-forensics" target="_blank" rel="noopener">Repository</a></p>
+      <div class="tagrow"><span class="tag">Image forensics</span><span class="tag">Watermarking</span><span class="tag">Pre-registration</span></div>
+      <div class="status">Status: pipeline and tests run on a synthetic pilot corpus; the learned watermark schemes attach through adapters and are not bundled.</div>
+    </div>
+    <div class="card">
+      <h3>Lineage-Aware Auditing of AI-Generated Segmentation Labels</h3>
+      <p>Tests whether using the training lineage of auditing models finds wrong AI-generated medical labels that naive consensus misses, checked against real expert references with a pre-specified decision rule. <a href="https://github.com/mostafizurr001/lineage-audit" target="_blank" rel="noopener">Repository</a></p>
+      <div class="tagrow"><span class="tag">Medical imaging</span><span class="tag">Model auditing</span><span class="tag">Reproducibility</span></div>
+      <div class="status">Status: code, configs, downloaders and tests are included; the repository contains no results yet.</div>
+    </div>
+    <div class="card">
+      <h3>QSR-ND: Precision Ceiling for Wearable AF Detection</h3>
+      <p>Measures how much information real ECG recordings carry about atrial fibrillation, converts it into bounds on the accuracy any model could reach, and compares trained baselines against those bounds. Estimators are checked against known-answer channels before touching real data. <a href="https://github.com/mostafizurr001/qsr-nd-precision-ceiling" target="_blank" rel="noopener">Repository</a></p>
+      <div class="tagrow"><span class="tag">Information theory</span><span class="tag">ECG / AF</span><span class="tag">Healthcare AI</span></div>
+      <div class="status">Status: research code with a 17-test suite; the full real-data analysis is meant to be run from the included Colab notebook.</div>
+    </div>
+    <div class="card">
+      <h3>QSR-ND: Federated Conformal AF-Burden Estimation</h3>
+      <p>Federated learning pipeline that estimates atrial-fibrillation burden with distribution-free coverage guarantees, stress-tested under client dropout and bandwidth-capped calibration reporting. <a href="https://github.com/mostafizurr001/qsr-nd-federated-conformal" target="_blank" rel="noopener">Repository</a></p>
+      <div class="tagrow"><span class="tag">Federated learning</span><span class="tag">Conformal prediction</span><span class="tag">Healthcare AI</span></div>
+      <div class="status">Status: pipeline implemented and tested on synthetic controls; the real PhysioNet cohort needs a separate download.</div>
+    </div>
+    <div class="card">
+      <h3>LOCAL_BOT (JARVIS)</h3>
+      <p>Local AI agent for macOS with a voice and HUD interface. It plans and runs tools on the machine, logs every tool call before it runs, and queues irreversible actions for approval. The core needs only PyYAML and can fall back to offline models. <a href="https://github.com/mostafizurr001/local-bot" target="_blank" rel="noopener">Repository</a></p>
+      <div class="tagrow"><span class="tag">AI agents</span><span class="tag">macOS</span><span class="tag">Audit logging</span></div>
+      <div class="status">Status: core, machine, web, scheduling and voice interface done; the code-builder milestone is not started.</div>
+    </div>
+    <div class="card">
+      <h3>Personal_Agent</h3>
+      <p>Human-in-the-loop assistant for finding PhD openings: an eligibility filter that flags unknown fields instead of guessing, extraction that must quote the source verbatim, approval-gated outreach drafts, and a safety scan before any GitHub sync. <a href="https://github.com/mostafizurr001/personal-agent" target="_blank" rel="noopener">Repository</a></p>
+      <div class="tagrow"><span class="tag">Automation</span><span class="tag">Human-in-the-loop</span><span class="tag">Python</span></div>
+      <div class="status">Status: logic tested with stubs and fake transports; live crawling, model extraction and email sending have not been run.</div>
     </div>
   </div>
 </section>
