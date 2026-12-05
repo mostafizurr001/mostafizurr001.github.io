@@ -258,6 +258,7 @@ ul, ol { list-style: none; }
 }
 .pub-head:hover .pub-toggle { border-color: var(--accent); color: var(--accent); }
 .pub-panel { overflow: hidden; }
+.pub-link { margin-top: 1rem; }
 .pub-panel-inner { padding: 0 3rem 1.5rem calc(4rem + 1.75rem); max-width: 52rem; }
 @media (max-width: 640px) {
   .pub-head { grid-template-columns: 1fr 2rem; }

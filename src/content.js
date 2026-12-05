@@ -50,6 +50,14 @@ export const publications = [
     tags: ['Decision support', 'Predictive analytics', 'Business intelligence'],
   },
   {
+    title: 'Shifting Correlative Trends of GC% Content and 3′ UTR Length',
+    venue: 'Biomedical Journal of Scientific & Technical Research (BJSTR), Vol. 63, Issue 1',
+    year: '2025',
+    body: 'Co-authored study reporting a moderate positive correlation (r = 0.52) between low GC% content and 3′ UTR length, and a moderate negative correlation (r = −0.57) between high GC% content and 3′ UTR length. The findings are consistent with earlier work on the asymmetric distribution of microRNA target sites along the 3′ UTR and suggest nucleotide composition may influence cis-acting regulatory elements there.',
+    tags: ['Bioinformatics', 'Genomics', 'Gene regulation'],
+    href: 'https://ideas.repec.org/a/abf/journl/v63y2025i1p55174-55175.html',
+  },
+  {
     title: 'Cybersecurity Risk Assessment Framework for MIS Platforms Using Deep Learning Techniques',
     venue: 'International Journal of Communication Networks and Information Security (IJCNIS)',
     year: '2024',
@@ -62,6 +70,15 @@ export const publications = [
     year: '2023',
     body: 'Built two web-based tools (SRNA 1.0, RMSE 1.0) enabling batch retrieval of up to ~1,000 RefSeq nucleotide sequences and computation of composition metrics (GC%, AT%, Z-DNA propensity) with intra-gene fragmentation analysis. Stack: Python, Streamlit, Biopython, NCBI RefSeq API.',
     tags: ['Bioinformatics', 'Web tooling', 'Sequence analysis'],
+  },
+  {
+    title: 'Self-Supervised Learning in AI: Transforming Data Efficiency and Model Generalization in Machine Learning',
+    venue: 'S. Nahar, M. M. Rahman, M. M. Rahman, M. M. Rahman, M. Shafiq',
+    year: '2023',
+    // Google Scholar lists no venue or abstract for this entry, so none is shown here.
+    tags: ['Self-supervised learning', 'Machine learning'],
+    href: 'https://scholar.google.com/scholar?cluster=10193819645710541840&hl=en',
+    linkLabel: 'View on Google Scholar',
   },
 ];
 
