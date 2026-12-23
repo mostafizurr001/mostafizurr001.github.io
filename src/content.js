@@ -29,7 +29,7 @@ export const education = [
   {
     degree: 'Master of Science in Computer Science',
     school: 'Troy University, Troy, Alabama',
-    period: 'Aug 2023 – Present',
+    period: 'Aug 2023 – Dec 2025',
     body: 'Research focus: Artificial Intelligence, Deep Learning, and System Security.',
   },
   {
